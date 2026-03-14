@@ -1,0 +1,10 @@
+debug/centroid.o
+debug/experiment.o
+debug/main.o
+debug/main_algorithm.o
+debug/mainwindow.o
+debug/minkowski_distance.o
+debug/qcustomplot.o
+debug/moc_main_algorithm.o
+debug/moc_mainwindow.o
+debug/moc_qcustomplot.o

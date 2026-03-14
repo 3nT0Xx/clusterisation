@@ -1,0 +1,10 @@
+release/centroid.o
+release/experiment.o
+release/main.o
+release/main_algorithm.o
+release/mainwindow.o
+release/minkowski_distance.o
+release/qcustomplot.o
+release/moc_main_algorithm.o
+release/moc_mainwindow.o
+release/moc_qcustomplot.o
